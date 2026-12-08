@@ -20,7 +20,11 @@
 | S17 | https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes |
 | S18 | https://docs.spring.io/spring-security/reference/6.5/migration-7/index.html (подготовка); https://docs.spring.io/spring-security/reference/migration/ (сверить документацию версии 7) |
 | S19 | https://github.com/FasterXML/jackson/blob/main/jackson3/MIGRATING_TO_JACKSON_3.md; https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0 |
-| S20 | https://docs.openrewrite.org/recipes/java/spring/boot4/upgradespringboot_4_0-community-edition/ (если рецепт уже доступен) |
+| S20 | https://docs.openrewrite.org/recipes/java/spring/boot4/upgradespringboot_4_0-community-edition/ (рецепт и его применимость) |
+| S21 | https://docs.openrewrite.org/reference/rewrite-maven-plugin (Maven POM, discover, dryRun, run и параметры) |
+| S22 | https://github.com/openrewrite/rewrite-spring/blob/main/src/main/resources/META-INF/rewrite/spring-boot-40.yml (состав рецепта; сверять с тегом выбранного релиза и его лицензией) |
+
+Дополнительный ориентир для проверки полноты 3.5 → 4.0: https://awesome-copilot.github.com/skill/spring-boot-4-migration/ (community-скилл `github/awesome-copilot`). Использовать его тематические разделы для поиска пропущенных компонентов; каждое решение подтверждать официальным upstream. Не устанавливать или выполнять сторонний скилл в рамках миграции автоматически.
 
 ## Обязательная проверка при любом сомнении
 

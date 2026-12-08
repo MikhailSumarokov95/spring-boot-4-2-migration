@@ -4,7 +4,7 @@
 
 | Маркер | Действие / проверка |
 |---|---|
-| Deprecated Boot 4.0 API | Проверить компиляцию с новым classpath, устранить удалённые API через локальные JAR/IDE. |
+| Deprecated Boot API | Проверить компиляцию с новым classpath, устранить удалённые API, проверить новые deprecations и их официальные замены по правилам SKILL.md. |
 | `jarmode=layertools` | Использовать поддерживаемый `tools`, проверить команды извлечения слоёв и Dockerfile. |
 | AOT и `skipTests` | Проверить CI: `skipTests` больше не пропускает test AOT в Boot Maven plugin; не обходить тесты через `maven.test.skip`. |
 | `spring.data.jpa.repositories.bootstrap-mode` | Для deferred проверить наличие подходящего `AsyncTaskExecutor`; для lazy проверить инициализацию и ошибки при первом запросе. |

@@ -17,10 +17,10 @@
 | GraphQL HTTP/SSE | Проверить допустимые методы (по умолчанию POST), клиентские GET/OPTIONS, auth. |
 | `SPRING_APPLICATION_JSON` | Проверить null/пустые объекты/массивы: теперь обрабатываются как пустые строки. Проверить порядок Set/Map binding. |
 | Buildpacks | Ubuntu 26.04 вместо 24.04; проверить base images, native libs, reproducibility. Для Cloud Bindings проверить известную несовместимость (`EnvironmentPostProcessor`); не отключать bindings без проверки фактической конфигурации сервисов. |
-| Maven `useTestClasspath` | Deprecated; при необходимости `testClasspath=all` для эквивалента true, `off` для false, проверить конкретный run/start goal. |
+| Maven `useTestClasspath` | Deprecated; при переходе на актуальный параметр использовать `testClasspath=all` для эквивалента true, `off` для false, проверить конкретный run/start goal. |
 
-## Deprecated — не обязательная миграция
+## API и настройки, ставшие deprecated при переходе
 
-`RestTemplate`/`TestRestTemplate`, их builders и auto-config, Pulsar starter, `KafkaProperties.buildProperties`, `RabbitProperties.determine…`, `spring.mvc.pathmatch.matching-strategy`. Не менять HTTP-клиент, протокол или Pulsar integration только из-за deprecation. Проверить использование, оставшиеся риски записать. Если API отсутствует или ломает контракт — минимальная миграция на подтверждённый новый API (RestClient/RestTestClient, KafkaConfigBuilder и т. п.).
+`RestTemplate`/`TestRestTemplate`, их builders и auto-config, Pulsar starter, `KafkaProperties.buildProperties`, `RabbitProperties.determine…`, `spring.mvc.pathmatch.matching-strategy`. Проверить, когда появилось deprecation, и при новом deprecation по умолчанию перейти на официально рекомендованный API (RestClient/RestTestClient, KafkaConfigBuilder и т. п.) после подтверждения эквивалентности используемого поведения. Если безопасный переход невозможен, обосновать сохранение в DECISIONS.md. Не менять протокол или библиотеку без соблюдения правил сохранения поведения и согласования замен из SKILL.md. Удалённые или несовместимые API требуют миграции.
 
 Проверить также удалённые deprecated Boot API через компиляцию и runtime. Использовать local metadata и при необходимости временный `spring-boot-properties-migrator` той же версии, удалить после проверки. Changelog 4.2 сравнивает 4.1.3 и 4.2.0.

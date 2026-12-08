@@ -14,6 +14,13 @@
 | S10 | https://docs.spring.io/spring-boot/4.2/appendix/dependency-versions/coordinates.html |
 | S11 | https://docs.spring.io/spring-boot/upgrading.html |
 | S13 | https://github.com/spring-projects/spring-boot/releases |
+| S14 | https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide |
+| S15 | https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Release-Notes |
+| S16 | https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Configuration-Changelog |
+| S17 | https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes |
+| S18 | https://docs.spring.io/spring-security/reference/6.5/migration-7/index.html (подготовка); https://docs.spring.io/spring-security/reference/migration/ (сверить документацию версии 7) |
+| S19 | https://github.com/FasterXML/jackson/blob/main/jackson3/MIGRATING_TO_JACKSON_3.md; https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0 |
+| S20 | https://docs.openrewrite.org/recipes/java/spring/boot4/upgradespringboot_4_0-community-edition/ (если рецепт уже доступен) |
 
 ## Поиск для библиотек, обнаруженных при аудите
 

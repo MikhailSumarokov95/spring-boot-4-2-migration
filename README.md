@@ -44,7 +44,7 @@
 
 # Аудит пагинации Hibernate
 
-Скилл [`spring-boot-4-2-hibernate-pagination/`](spring-boot-4-2-hibernate-pagination/) проверяет пагинированные запросы с `JOIN FETCH`, `EntityGraph` и `FetchProfile`. Он находит реальные вызовы, воспроизводит проблемы с `@DiscriminatorFormula`, другими SQL-формулами, пропущенным лимитом, неполной коллекцией, count и кэшами. Скопируйте папку целиком в `.agents/skills/` или каталог скиллов агента.
+Скилл [`spring-boot-4-2-hibernate-pagination/`](spring-boot-4-2-hibernate-pagination/) проверяет на Boot 4.1.x и 4.2.x пагинированные запросы с `JOIN FETCH`, `EntityGraph` и `FetchProfile`. Он находит реальные вызовы, воспроизводит проблемы с `@DiscriminatorFormula`, другими SQL-формулами, пропущенным лимитом, неполной коллекцией, count и кэшами. Скопируйте папку целиком в `.agents/skills/` или каталог скиллов агента.
 
 > Используй `$spring-boot-4-2-hibernate-pagination`. Найди рискованные вызовы пагинации, подтверди их тестами на целевом стеке и предложи минимальные обходы с проверкой бизнес-контракта и стоимости относительно Boot 3.5.x.
 

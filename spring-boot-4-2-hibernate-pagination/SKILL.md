@@ -1,6 +1,6 @@
 ---
 name: spring-boot-4-2-hibernate-pagination
-description: Audit Hibernate collection-fetch pagination in a Spring Boot 3.5.x to 4.x migration. Trace Pageable, fetch joins, entity graphs, fetch profiles, and SQL formulas to real repository calls, reproduce failures with database tests, and propose small workarounds validated against the Boot 3.5.x behavior and cost baseline.
+description: Audit Hibernate collection-fetch pagination on Spring Boot 4.1.x and 4.2.x, including migrations from 3.5.x. Trace Pageable, fetch joins, entity graphs, fetch profiles, and SQL formulas to real repository calls, reproduce failures with database tests, and validate small workarounds against the Boot 3.5.x behavior and cost baseline.
 ---
 
 # Аудит пагинации Hibernate при миграции Spring Boot
